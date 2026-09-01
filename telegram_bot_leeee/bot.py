@@ -17,7 +17,7 @@ from handlers.events import router as events_router
 from handlers.admin_panel import router as admin_panel_router
 import keyboards as kb
 
-BOT_TOKEN = "8721366712:AAHgMYsPH3OI5WWzO_y4L0Y_CcXnru9s8VQ"
+BOT_TOKEN = "token"
 
 dp = Dispatcher()
 
